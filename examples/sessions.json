@@ -1,0 +1,18 @@
+[
+  {
+    "player": "Пример",
+    "started": "2026-12-13T10:00:00+03:00",
+    "finished": "2026-12-13T10:05:00+03:00",
+    "attempt_count": 6,
+    "attempts": [
+      {"hero": "rabbit", "level": 1, "outcome": "nightmare", "stars": 0},
+      {"hero": "rabbit", "level": 1, "outcome": "good", "stars": 3},
+      {"hero": "iriska", "level": 2, "outcome": "strange", "stars": 1},
+      {"hero": "radost", "level": 3, "outcome": "good", "stars": 3},
+      {"hero": "businka", "level": 4, "outcome": "good", "stars": 3},
+      {"hero": "almaz", "level": 5, "outcome": "strange", "stars": 1}
+    ],
+    "total_stars": 11,
+    "complete": true
+  }
+]
