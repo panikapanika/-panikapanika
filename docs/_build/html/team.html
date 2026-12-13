@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="ru" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Распределение ответственности &#8212; документация Фабрика снов — Lite Final </title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=27fed22d" />
+    <script src="_static/documentation_options.js?v=372fde1a"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/translations.js?v=cd1d70c9"></script>
+    <link rel="index" title="Алфавитный указатель" href="genindex.html" />
+    <link rel="search" title="Поиск" href="search.html" />
+    <link rel="prev" title="Модули и API" href="api.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="id1">
+<h1>Распределение ответственности<a class="headerlink" href="#id1" title="Ссылка на этот заголовок">¶</a></h1>
+<p>Предлагаемое распределение для самостоятельного изучения и доработки Lite Final:</p>
+<ul class="simple">
+<li><p>Арина: <code class="docutils literal notranslate"><span class="pre">game/arina.py</span></code>, <code class="docutils literal notranslate"><span class="pre">game/workshop.py</span></code> — ингредиенты, рецепты, выбор,
+оценка и мастерская; тесты логики сна.</p></li>
+<li><p>Кристина: <code class="docutils literal notranslate"><span class="pre">game/kristina.py</span></code>, <code class="docutils literal notranslate"><span class="pre">game/files.py</span></code> — каталог JSON, герои,
+последовательное прохождение, история попыток, формирование и запись журнала результатов; тесты каталога и прогресса.</p></li>
+<li><p>Диана: <code class="docutils literal notranslate"><span class="pre">game/diana.py</span></code> — изображения, кнопки, общая основа, информационные экраны и фоновая мелодия;
+тесты интерфейса.</p></li>
+<li><p>Марина: <code class="docutils literal notranslate"><span class="pre">main.py</span></code>, <code class="docutils literal notranslate"><span class="pre">game/marina.py</span></code> — запуск, окно, игровой цикл, переходы
+и вызов сохранения сессии; тесты управления игрой.</p></li>
+<li><p>Общая проверка: <code class="docutils literal notranslate"><span class="pre">tests/test_integration.py</span></code> — полный путь игрока.</p></li>
+</ul>
+<section id="id2">
+<h2>Объектно-ориентированный подход<a class="headerlink" href="#id2" title="Ссылка на этот заголовок">¶</a></h2>
+<ul class="simple">
+<li><p>Инкапсуляция: <code class="docutils literal notranslate"><span class="pre">Dream._selected</span></code> и <code class="docutils literal notranslate"><span class="pre">Progress._stars</span></code> не изменяются напрямую
+внешним кодом. Свойство <code class="docutils literal notranslate"><span class="pre">Dream.selected</span></code> возвращает копию словаря.</p></li>
+<li><p>Наследование: <code class="docutils literal notranslate"><span class="pre">InfoScreen</span></code> и <code class="docutils literal notranslate"><span class="pre">WorkshopScreen</span></code> наследуют <code class="docutils literal notranslate"><span class="pre">Screen</span></code>.</p></li>
+<li><p>Полиморфизм: игровой цикл вызывает <code class="docutils literal notranslate"><span class="pre">handle</span></code> и <code class="docutils literal notranslate"><span class="pre">draw</span></code> текущего экрана,
+не выясняя его конкретный класс.</p></li>
+<li><p>Абстракция: <code class="docutils literal notranslate"><span class="pre">Game.finish</span></code> обращается к <code class="docutils literal notranslate"><span class="pre">Dream.evaluate</span></code> через готовый интерфейс.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&#64;dataclass(frozen=True)</span></code> создаёт методы для моделей и ограничивает изменение полей.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&#64;property</span></code> позволяет получать готовность сна и прогресс как атрибуты.</p></li>
+</ul>
+<p>Это распределение зон ответственности, а не свидетельство личного авторства.</p>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">Фабрика снов — Lite Final</a></h1>
+
+
+
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Искать" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Навигация</h3>
+<p class="caption" role="heading"><span class="caption-text">Разделы</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="usage.html">Запуск и проверка</a></li>
+<li class="toctree-l1"><a class="reference internal" href="api.html">Модули и API</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Распределение ответственности</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id2">Объектно-ориентированный подход</a></li>
+</ul>
+</li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="api.html" title="предыдущая глава">Модули и API</a></li>
+  </ul></li>
+</ul>
+</div>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.2.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/team.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>
