@@ -1,0 +1,102 @@
+[
+  {
+    "id": "palace",
+    "category": "Место",
+    "name": "Хрустальный дворец"
+  },
+  {
+    "id": "fairy_kingdom",
+    "category": "Место",
+    "name": "Сказочное королевство"
+  },
+  {
+    "id": "painted_world",
+    "category": "Место",
+    "name": "Нарисованный мир"
+  },
+  {
+    "id": "garden",
+    "category": "Место",
+    "name": "Цветущий сад"
+  },
+  {
+    "id": "sky_islands",
+    "category": "Место",
+    "name": "Небесные острова"
+  },
+  {
+    "id": "flight",
+    "category": "Действие",
+    "name": "Полёт"
+  },
+  {
+    "id": "enter_story",
+    "category": "Действие",
+    "name": "Войти в сказку"
+  },
+  {
+    "id": "animate_painting",
+    "category": "Действие",
+    "name": "Оживить картину"
+  },
+  {
+    "id": "create_kingdom",
+    "category": "Действие",
+    "name": "Создание королевства"
+  },
+  {
+    "id": "nature",
+    "category": "Действие",
+    "name": "Пробуждение природы"
+  },
+  {
+    "id": "independence",
+    "category": "Чувство",
+    "name": "Независимость"
+  },
+  {
+    "id": "delight",
+    "category": "Чувство",
+    "name": "Восторг"
+  },
+  {
+    "id": "care",
+    "category": "Чувство",
+    "name": "Забота"
+  },
+  {
+    "id": "inspiration",
+    "category": "Чувство",
+    "name": "Вдохновение"
+  },
+  {
+    "id": "freedom",
+    "category": "Чувство",
+    "name": "Свобода"
+  },
+  {
+    "id": "book",
+    "category": "Деталь",
+    "name": "Живая книга"
+  },
+  {
+    "id": "seed",
+    "category": "Деталь",
+    "name": "Золотое семечко"
+  },
+  {
+    "id": "wings",
+    "category": "Деталь",
+    "name": "Волшебные крылья"
+  },
+  {
+    "id": "scepter",
+    "category": "Деталь",
+    "name": "Королевский скипетр"
+  },
+  {
+    "id": "brush",
+    "category": "Деталь",
+    "name": "Волшебная кисть"
+  }
+]
